@@ -8,7 +8,7 @@ The entire configuration that controls the radar is defined in a single configur
 
 ### Chirp and Pulse Parameters
 * `sample_rate`: Sample rate of the generated chirp (used as TX and RX rate too), specified in Hz
-    - On the X310, the sample rate should be an even integer division of the main clock rate
+    - On the X310 and the B205mini-i, the sample rate should be an even integer division of the main clock rate. You can read more about it [here](https://files.ettus.com/manual_archive/v4.9.0.0/html/page_general.html#general_sampleratenotes)
 * `chirp_type`: Chirp frequency progression type
     - Supported options: "linear", "hyperbolic"
 * `chirp_bandwidth`: Bandwidth of the chirp, specified in Hz
