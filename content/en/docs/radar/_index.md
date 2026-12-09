@@ -29,29 +29,10 @@ This guide is divided into three parts to help set up and understand ORCA. ORCA 
 {{% /pageinfo %}}
 
 
-<div style="background-color: #e4ede7; 
-            border-radius: 8px; 
-            padding: 25px; 
-            margin: 30px 0;">
-
-    <h2 style="text-align: center; 
-               color: #426b55; 
-               margin-top: 0; 
-               margin-bottom: 20px;">
-        ORCA Overview
-    </h2>
-
-    <div style="max-width: 800px; margin: 0 auto;">
-        <iframe
-            style="width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 5px;"
-            src="https://www.youtube.com/embed/7SuHaCH4ixI"
-            title="ORCA Overview"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-        </iframe>
-    </div>
-
-</div>
+{{% pageinfo %}}
+## ORCA Overview
+{{< youtube 7SuHaCH4ixI >}}
+{{% /pageinfo %}}
 
 
 
